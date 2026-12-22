@@ -17,7 +17,7 @@ nvidia-cublas-cu11==11.10.3.66
 nvidia-cuda-nvrtc-cu11==11.7.99
 nvidia-cuda-runtime-cu11==11.7.99
 nvidia-cudnn-cu11==8.5.0.96
-Pillow==9.3.0
+Pillow==13.0.0
 psycopg2-binary==2.9.3
 pydantic==1.10.2
 PyJWT==2.6.0
